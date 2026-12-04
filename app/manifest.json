@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "app_version": "6.5.4",
+  "app_version": "6.5.5",
   "min_version": "",
-  "generated_at": "2026-12-04T12:54:55Z",
+  "generated_at": "2026-12-04T13:19:29Z",
   "archive": {
-    "name": "starsavior-app-6.5.4.zip",
-    "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/starsavior-app-6.5.4.zip",
-    "size": 139923057,
-    "sha256": "e9b65288eeb56482e1619087cdfa721853acdd7f608341302d7410e09a270ae9"
+    "name": "starsavior-app-6.5.5.zip",
+    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.5.5/starsavior-app-6.5.5.zip",
+    "size": 139998836,
+    "sha256": "523383f19d0db0074bef9f8e1e93c3eaec5eff427ae38433c09d30be31a491ea"
   },
   "files_total": 0,
   "files_changed": 0,
   "files": [],
-  "notes": "StarSavior 6.5.4（GitHub Pages 初始 manifest；大文件暂回退 OSS）",
-  "signature": "kTAwoaeu+GtcIx2kiFH9z1aurt0DdJCTutiP3BZJJ6fenXPfmSPP++1YJUPmtCe1BpQ8mgooMd2fQ3KUp82VDA=="
+  "notes": "StarSavior v6.5.5",
+  "signature": "3MYb6Y8EHmPxiSSFdfE0e7PuCJsTFcF+BTwaPhjeZRfXutbRLmrObmN8k7xIyMR7+zpblvZaf/+ZRGFb7aGBAw=="
 }
