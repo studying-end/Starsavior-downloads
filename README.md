@@ -21,15 +21,17 @@
 ## 后台输入 helper（实验，默认关闭）
 
 - 文件：`bg_input_bridge.exe`
-- 版本：helper v1.0.0（app 6.5.5 / game 2.80.2809001）
-- 大小：70,712,841 字节（约 67.4 MB）
-- SHA-256：`0e9f3835a357a0c9d22c58c656283973203700a2019e80396b1ba9110dbe7f91`
+- 版本：helper v1.1.0（app 6.5.6+ / game 2.80.2809001）
+- 大小：70,718,699 字节（约 67.4 MB）
+- SHA-256：`de9a2c7566e118e2105a8550044dd47e8a742367d70441f1a4474df3fbbfa59a`
 - 下载地址：
-  https://github.com/studying-end/Starsavior-downloads/releases/download/helper-v1.0.0/bg_input_bridge.exe
+  https://github.com/studying-end/Starsavior-downloads/releases/download/helper-v1.1.0/bg_input_bridge.exe
 - 校验文件：
-  https://github.com/studying-end/Starsavior-downloads/releases/download/helper-v1.0.0/bg_input_bridge.exe.sha256
+  https://github.com/studying-end/Starsavior-downloads/releases/download/helper-v1.1.0/bg_input_bridge.exe.sha256
 
-用法：把 `bg_input_bridge.exe` 放到 `StarSaviorConsole.exe` 同目录，在设置里打开「后台输入（实验）」。
+用法：退出游戏和控制台，把 `bg_input_bridge.exe` 覆盖到 `StarSaviorConsole.exe` 同目录；重新启动游戏后在设置里打开「后台输入（实验）」。
+
+v1.1.0 新增：训练页五行失败率/增益/潜质点读取、训练页 `BUTTON_BACK` 返回修复、只读网络包耐力/潜质点读取。旧版 helper 不会自动升级，必须手动覆盖并重启游戏。
 
 > 风险：Frida 产物可能被杀软误报；后台注入可能违反游戏 ToS，使用风险自负。默认关闭，桥失效自动回退前台输入。
 
