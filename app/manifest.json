@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "app_version": "6.6.1",
+  "app_version": "6.6.2",
   "min_version": "",
-  "generated_at": "2026-12-08T15:59:20Z",
+  "generated_at": "2026-12-10T11:47:25Z",
   "archive": {
-    "name": "starsavior-app-6.6.1.zip",
-    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.1/starsavior-app-6.6.1.zip",
-    "size": 234691490,
-    "sha256": "0d49855589e4c04b7a289733df6410ae301b4b341433c288a8f42833adf487a4",
-    "fallback_url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/starsavior-app-6.6.1.zip"
+    "name": "starsavior-app-6.6.2.zip",
+    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.2/starsavior-app-6.6.2.zip",
+    "size": 234701407,
+    "sha256": "777fce5654a86024bbdf91dddf4432078637dde3cdc492631f1f571ba29550fb",
+    "fallback_url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/starsavior-app-6.6.2.zip"
   },
   "files_total": 2150,
-  "files_changed": 42,
+  "files_changed": 2,
   "files": [
     {
       "path": "81d243bd2c585b0f4821__mypyc.pyd",
@@ -391,18 +391,12 @@
     {
       "path": "data_public_key.pem",
       "size": 116,
-      "sha256": "4ef3c7c625f2332f7dde7e88937985b08ea83346939b4bfa54dbc0a2d18f3d01",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/data_public_key.pem.gz",
-      "gz_size": 113,
-      "gz_sha256": "618ca44f8ba5b107a947f23d341360aa9ae09da56294476dbfae30dd93cebf45"
+      "sha256": "4ef3c7c625f2332f7dde7e88937985b08ea83346939b4bfa54dbc0a2d18f3d01"
     },
     {
       "path": "journey_bridge.exe",
       "size": 70707749,
-      "sha256": "28bca4119306c3d547e1e613e2c534d2979eac9325366623d101b533e300e5f2",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/journey_bridge.exe.gz",
-      "gz_size": 70241769,
-      "gz_sha256": "9ae71fdfc0fd021f06d694b1a10d3faabd0067c128c3d790910c776a6d488841"
+      "sha256": "28bca4119306c3d547e1e613e2c534d2979eac9325366623d101b533e300e5f2"
     },
     {
       "path": "libcrypto-3.dll",
@@ -427,26 +421,17 @@
     {
       "path": "msvcp140.dll",
       "size": 549176,
-      "sha256": "2869f84e6de14c91502fddde24b2e5922bffa7fc5bcf15148f062bd689c5bc78",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/msvcp140.dll.gz",
-      "gz_size": 181331,
-      "gz_sha256": "6c8314e6ae7295ec0a7fcac46a661adadce9602785eb621b766418499c35cd36"
+      "sha256": "2869f84e6de14c91502fddde24b2e5922bffa7fc5bcf15148f062bd689c5bc78"
     },
     {
       "path": "msvcp140_1.dll",
       "size": 27448,
-      "sha256": "bda93874952535bd1e6a0d681f0858a1876c5eccd5734b0b3ad6558a0009e682",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/msvcp140_1.dll.gz",
-      "gz_size": 14947,
-      "gz_sha256": "2451aa3c80e24b2ec96e0d1613d68181e13b2d457372bd28995f0ffcc2f151d2"
+      "sha256": "bda93874952535bd1e6a0d681f0858a1876c5eccd5734b0b3ad6558a0009e682"
     },
     {
       "path": "msvcp140_2.dll",
       "size": 271672,
-      "sha256": "ce032ef5f4b479dce9ec5535660957b77ddd17087038c8074a2cce376ca34334",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/msvcp140_2.dll.gz",
-      "gz_size": 107624,
-      "gz_sha256": "64d9409787c78ab95be93546a24553b12d3cc5dc0645425b22a062e81d6e42cd"
+      "sha256": "ce032ef5f4b479dce9ec5535660957b77ddd17087038c8074a2cce376ca34334"
     },
     {
       "path": "numpy/core/_multiarray_tests.pyd",
@@ -576,178 +561,112 @@
     {
       "path": "PySide6/qt-plugins/iconengines/qsvgicon.dll",
       "size": 72504,
-      "sha256": "a6e0966c300aff1be7c24c3e15d0147b6c6febab4b04e6496d5a795b7398bcf7",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/iconengines/qsvgicon.dll.gz",
-      "gz_size": 34930,
-      "gz_sha256": "647e1909664ab05195ede94fb4ca831867dfed3addd69d4ede84c94b2521b7df"
+      "sha256": "a6e0966c300aff1be7c24c3e15d0147b6c6febab4b04e6496d5a795b7398bcf7"
     },
     {
       "path": "PySide6/qt-plugins/imageformats/qgif.dll",
       "size": 45368,
-      "sha256": "b85f6ca86f7aaee4399a74b479a6e5db0a89fc3fd65aad3e4d90a3efe5ca07f9",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/imageformats/qgif.dll.gz",
-      "gz_size": 24572,
-      "gz_sha256": "51f65e430f0733003b244b51a9f8b51a946c12110d5ae7dee1ef28f99fa92bf6"
+      "sha256": "b85f6ca86f7aaee4399a74b479a6e5db0a89fc3fd65aad3e4d90a3efe5ca07f9"
     },
     {
       "path": "PySide6/qt-plugins/imageformats/qicns.dll",
       "size": 56632,
-      "sha256": "3c5e10b58dea33c3e0ef560d579dea95f90cab0ebbd129b50aff59b0062230a9",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/imageformats/qicns.dll.gz",
-      "gz_size": 29013,
-      "gz_sha256": "096dc4b0ab7d02aeb7da6cc8bfc8f8968ad44b61929b474d51f0dedc10ef29cc"
+      "sha256": "3c5e10b58dea33c3e0ef560d579dea95f90cab0ebbd129b50aff59b0062230a9"
     },
     {
       "path": "PySide6/qt-plugins/imageformats/qico.dll",
       "size": 46392,
-      "sha256": "10c3cdab01620d0aeff37cec3ecd31426524c2419caf34d0e005539720ef4e86",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/imageformats/qico.dll.gz",
-      "gz_size": 24656,
-      "gz_sha256": "fdf26a3099cb102945d2dc4566c29c5840cfa27e1c58b50958a1d751b9145688"
+      "sha256": "10c3cdab01620d0aeff37cec3ecd31426524c2419caf34d0e005539720ef4e86"
     },
     {
       "path": "PySide6/qt-plugins/imageformats/qjpeg.dll",
       "size": 592184,
-      "sha256": "7ba4675b056c0ffe6bc71d64287fd84a85bf5cf806f7c2f3263af092d1b661cf",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/imageformats/qjpeg.dll.gz",
-      "gz_size": 200376,
-      "gz_sha256": "f015a797c6fd9de2ef0788439b6a94d59cd03c86d8967315bcdf940da3abafb0"
+      "sha256": "7ba4675b056c0ffe6bc71d64287fd84a85bf5cf806f7c2f3263af092d1b661cf"
     },
     {
       "path": "PySide6/qt-plugins/imageformats/qpdf.dll",
       "size": 42296,
-      "sha256": "9dffde1d73289405b1afce83ef2aef4e4873c4d2c6c4480a041d1b182d228fc8",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/imageformats/qpdf.dll.gz",
-      "gz_size": 21868,
-      "gz_sha256": "892195352f03b42ac9ff122b17ec1c5d4528a372c61019a085a77fda05d42251"
+      "sha256": "9dffde1d73289405b1afce83ef2aef4e4873c4d2c6c4480a041d1b182d228fc8"
     },
     {
       "path": "PySide6/qt-plugins/imageformats/qsvg.dll",
       "size": 39736,
-      "sha256": "77ac199821d7f4d458c266bdddf39e1df61d41215dd2bd8134a7d41769e6a452",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/imageformats/qsvg.dll.gz",
-      "gz_size": 20906,
-      "gz_sha256": "bdb61e08fa07d472f09868394774a1d1206e57bcc715d19050514c70b8ab7f1e"
+      "sha256": "77ac199821d7f4d458c266bdddf39e1df61d41215dd2bd8134a7d41769e6a452"
     },
     {
       "path": "PySide6/qt-plugins/imageformats/qtga.dll",
       "size": 38712,
-      "sha256": "526dd436293ebdd777e9864b5df0cea2606102788784aab1dd7fec6a64681f6f",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/imageformats/qtga.dll.gz",
-      "gz_size": 20268,
-      "gz_sha256": "38468278daa25293af1dcbfa824c0dfca42a1a77bafccc4a0e5e6dfb01713ce7"
+      "sha256": "526dd436293ebdd777e9864b5df0cea2606102788784aab1dd7fec6a64681f6f"
     },
     {
       "path": "PySide6/qt-plugins/imageformats/qtiff.dll",
       "size": 991544,
-      "sha256": "b467060b22942e7dc2a4dd94d16f135cbf74067c55478e79ab116a64c12c21b3",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/imageformats/qtiff.dll.gz",
-      "gz_size": 341931,
-      "gz_sha256": "6003a04b19e273e0f2e928cc50f8d5298fc545e08358bbda2246f500f1a60c29"
+      "sha256": "b467060b22942e7dc2a4dd94d16f135cbf74067c55478e79ab116a64c12c21b3"
     },
     {
       "path": "PySide6/qt-plugins/imageformats/qwbmp.dll",
       "size": 36664,
-      "sha256": "ae7386d7cc402c500ba3142fb1f671cfab8a0470ae1d2a057c4757d44c59a661",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/imageformats/qwbmp.dll.gz",
-      "gz_size": 19278,
-      "gz_sha256": "ebb3f1d75a27e8641c4ed1666a5db62c4ecb4b4792bcde60cc52b2f26b4a3f52"
+      "sha256": "ae7386d7cc402c500ba3142fb1f671cfab8a0470ae1d2a057c4757d44c59a661"
     },
     {
       "path": "PySide6/qt-plugins/imageformats/qwebp.dll",
       "size": 565048,
-      "sha256": "0cc2bfaeb94bbb7bfafade139b30074c3c7dea233d9f3d1f026dafa38b83564b",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/imageformats/qwebp.dll.gz",
-      "gz_size": 276655,
-      "gz_sha256": "230c8dcf656f784759f630aa6b9a4d188f7cca6d6aecc8f39dcd7be45aab4c4b"
+      "sha256": "0cc2bfaeb94bbb7bfafade139b30074c3c7dea233d9f3d1f026dafa38b83564b"
     },
     {
       "path": "PySide6/qt-plugins/platforms/qdirect2d.dll",
       "size": 1083704,
-      "sha256": "1cdf49297db22d76b52794272bd0ed3a0bd3a1ccbe3430bf47d09569da610772",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/platforms/qdirect2d.dll.gz",
-      "gz_size": 470903,
-      "gz_sha256": "ba037bf5a133ffa85af313a9df78f137b6da686720f05f9dc7492b8c888814c0"
+      "sha256": "1cdf49297db22d76b52794272bd0ed3a0bd3a1ccbe3430bf47d09569da610772"
     },
     {
       "path": "PySide6/qt-plugins/platforms/qminimal.dll",
       "size": 62264,
-      "sha256": "4786e50b37427519598d2fbd4657e0023cced2041fd6023c811a5c15151fc347",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/platforms/qminimal.dll.gz",
-      "gz_size": 25174,
-      "gz_sha256": "88a6d5217bf58cb78f7a341362c2fe44f31be2ae103d1e7174ab744b8e28b25f"
+      "sha256": "4786e50b37427519598d2fbd4657e0023cced2041fd6023c811a5c15151fc347"
     },
     {
       "path": "PySide6/qt-plugins/platforms/qoffscreen.dll",
       "size": 111416,
-      "sha256": "a5db827c70745f2c48f100a2077374fb0e7bdecb94d18c4abd19297810cfe070",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/platforms/qoffscreen.dll.gz",
-      "gz_size": 47845,
-      "gz_sha256": "ea1ec0f488178d08e5fa3ca1119a47e63b3a6da3c43807cd6cceeb58b8cfaaee"
+      "sha256": "a5db827c70745f2c48f100a2077374fb0e7bdecb94d18c4abd19297810cfe070"
     },
     {
       "path": "PySide6/qt-plugins/platforms/qwindows.dll",
       "size": 1004344,
-      "sha256": "876b67dfb5157bd3193c4a7827d71bb5a80a1d9ebf9ac6b81347a17a2a3eecdc",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/platforms/qwindows.dll.gz",
-      "gz_size": 435918,
-      "gz_sha256": "d1b006f0720dcbacc129cf4ad37c99f9e1d34a87467b90355b71ba8e3945a36f"
+      "sha256": "876b67dfb5157bd3193c4a7827d71bb5a80a1d9ebf9ac6b81347a17a2a3eecdc"
     },
     {
       "path": "PySide6/qt-plugins/styles/qmodernwindowsstyle.dll",
       "size": 240440,
-      "sha256": "34c07709cdf0cbfd2192d02a2fcc4b0e1a298cfb77f2ae6cbd5611e2ac902358",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/qt-plugins/styles/qmodernwindowsstyle.dll.gz",
-      "gz_size": 111263,
-      "gz_sha256": "f06c06e7fb1d8cb3e06138a21a493b40f0c3e34eb2bd9e5d3d38887eab1c9d5b"
+      "sha256": "34c07709cdf0cbfd2192d02a2fcc4b0e1a298cfb77f2ae6cbd5611e2ac902358"
     },
     {
       "path": "PySide6/QtCore.pyd",
       "size": 3518776,
-      "sha256": "ecc4112cb22e01739b93020a0a6ffb2e518abb8e743fa32aacc4b8ca0205e1ea",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/QtCore.pyd.gz",
-      "gz_size": 1227876,
-      "gz_sha256": "b0c6e24cca15b6bc4b22da056ddee393e33c5002da4391d703428d1386ce4014"
+      "sha256": "ecc4112cb22e01739b93020a0a6ffb2e518abb8e743fa32aacc4b8ca0205e1ea"
     },
     {
       "path": "PySide6/QtGui.pyd",
       "size": 3940664,
-      "sha256": "e777a631975e6b0af4cab322ac8b36a9cc635c6935d158e208c1888cdadc2653",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/QtGui.pyd.gz",
-      "gz_size": 1380963,
-      "gz_sha256": "1f8ae9aa8ab17f3d0522a98edc3d9f7eabd20b143c4d301b5eb3d5a3624ea4c9"
+      "sha256": "e777a631975e6b0af4cab322ac8b36a9cc635c6935d158e208c1888cdadc2653"
     },
     {
       "path": "PySide6/QtNetwork.pyd",
       "size": 1040184,
-      "sha256": "9253c448f5a0859e0bb9d857bd564695b0a398093ef9cf577512e0a7f30fa4a3",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/QtNetwork.pyd.gz",
-      "gz_size": 363460,
-      "gz_sha256": "8e12c73575248d340124fff0f123d002c4284938966708c85787f0ba08800b03"
+      "sha256": "9253c448f5a0859e0bb9d857bd564695b0a398093ef9cf577512e0a7f30fa4a3"
     },
     {
       "path": "PySide6/QtTest.pyd",
       "size": 186168,
-      "sha256": "db3f8ce24c8eebaa5c121a767e5bcfb64e1873c5162cf625545db72df420d65b",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/QtTest.pyd.gz",
-      "gz_size": 75519,
-      "gz_sha256": "52a445895bb99fbbd650dd431a5e3288dc072f43425d7b6b12eb5c6c176774a1"
+      "sha256": "db3f8ce24c8eebaa5c121a767e5bcfb64e1873c5162cf625545db72df420d65b"
     },
     {
       "path": "PySide6/QtWidgets.pyd",
       "size": 4910904,
-      "sha256": "1421084e9bd8423ba39b218ad7c5666515b517ec322580fc6dd94959dbe5581b",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/PySide6/QtWidgets.pyd.gz",
-      "gz_size": 1537114,
-      "gz_sha256": "6537fff93eeecfe862b1bb0500fd387bcc780fcc0454e288cdbf0f50d88765ac"
+      "sha256": "1421084e9bd8423ba39b218ad7c5666515b517ec322580fc6dd94959dbe5581b"
     },
     {
       "path": "pyside6.abi3.dll",
       "size": 261944,
-      "sha256": "13b84605e0f3f40d63d628040430d0417a8e5482a07b463acbdd93df23a85773",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/pyside6.abi3.dll.gz",
-      "gz_size": 119542,
-      "gz_sha256": "370b9dcd478a0aff38eb73cce5c0371fa9d847f1ccb05d978c9466f032bf8032"
+      "sha256": "13b84605e0f3f40d63d628040430d0417a8e5482a07b463acbdd93df23a85773"
     },
     {
       "path": "python3.dll",
@@ -762,58 +681,37 @@
     {
       "path": "qt6core.dll",
       "size": 10501944,
-      "sha256": "2ddd0de52a60683fb8ae000e81755334a2892eb75e3b7a720a5cf721e6539835",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/qt6core.dll.gz",
-      "gz_size": 3728307,
-      "gz_sha256": "60ed04ad7180f6f07ee5eb82a765264155dfbb21b941eb9f832a1f3165d6207f"
+      "sha256": "2ddd0de52a60683fb8ae000e81755334a2892eb75e3b7a720a5cf721e6539835"
     },
     {
       "path": "qt6gui.dll",
       "size": 9795896,
-      "sha256": "a03a55835fc415136c6853b3606dbf2bfb54869deffefb7b9529a2c56a8ca62e",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/qt6gui.dll.gz",
-      "gz_size": 4342946,
-      "gz_sha256": "177577dd7cca861a3f28823b07cbfd5ebc115385e19b11137eb069fa39813a60"
+      "sha256": "a03a55835fc415136c6853b3606dbf2bfb54869deffefb7b9529a2c56a8ca62e"
     },
     {
       "path": "qt6network.dll",
       "size": 1753912,
-      "sha256": "95736d63efbe7a83af21c48302ee943e3b3b81e06da218c42e6db0d1ceeaa9c9",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/qt6network.dll.gz",
-      "gz_size": 765084,
-      "gz_sha256": "92e54ed8ee2f528753007cff0954ed3f8fc876e51b414d0fe14d8ef1699e505d"
+      "sha256": "95736d63efbe7a83af21c48302ee943e3b3b81e06da218c42e6db0d1ceeaa9c9"
     },
     {
       "path": "qt6pdf.dll",
       "size": 4621624,
-      "sha256": "b9372ac049c2ac6583ec0c19f9c9098ea67dc24f684d75bcd6bcb641636b58e6",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/qt6pdf.dll.gz",
-      "gz_size": 2468986,
-      "gz_sha256": "5393cddf3779686be072afd6c06f5f562c21691c07ce74a8f7543b877d2497e6"
+      "sha256": "b9372ac049c2ac6583ec0c19f9c9098ea67dc24f684d75bcd6bcb641636b58e6"
     },
     {
       "path": "qt6svg.dll",
       "size": 609592,
-      "sha256": "503533ea63d81c49a75edbb792bc05ca95184f7cc7dc1b957652ebe261633b72",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/qt6svg.dll.gz",
-      "gz_size": 258012,
-      "gz_sha256": "d0c6d723858d9b0a67985ca1117edf16f41d2cea954d551c5161048c2fb830aa"
+      "sha256": "503533ea63d81c49a75edbb792bc05ca95184f7cc7dc1b957652ebe261633b72"
     },
     {
       "path": "qt6test.dll",
       "size": 384824,
-      "sha256": "1205e86e2d8c7afdecad2f6af6edc7c632dfc6c2e71a1eff349ac80237776bc5",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/qt6test.dll.gz",
-      "gz_size": 170325,
-      "gz_sha256": "f49a649decb36c335e674a12254b2e67572a7e000f0490e7d61def39c5152eb0"
+      "sha256": "1205e86e2d8c7afdecad2f6af6edc7c632dfc6c2e71a1eff349ac80237776bc5"
     },
     {
       "path": "qt6widgets.dll",
       "size": 6488376,
-      "sha256": "2cc6d2221d25d95c2571baabf6afbf7f014f2831e38939f1a206883db264ac76",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/qt6widgets.dll.gz",
-      "gz_size": 2930797,
-      "gz_sha256": "28aba330dd5ec301f7cfa79d77eceec28d125e10571c18bc0e816586bdb76161"
+      "sha256": "2cc6d2221d25d95c2571baabf6afbf7f014f2831e38939f1a206883db264ac76"
     },
     {
       "path": "rapidfuzz/_feature_detector_cpp.pyd",
@@ -863,50 +761,32 @@
     {
       "path": "shiboken6/msvcp140.dll",
       "size": 549176,
-      "sha256": "2fb24e1c0f24b4f151a9b1675438050f5c7e5e7c136d00405b49e94f1deead8a",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/shiboken6/msvcp140.dll.gz",
-      "gz_size": 181335,
-      "gz_sha256": "a8589ee2d163ca54d6d0be855679b2941dd26d10ff0e947b9b8817478ffba625"
+      "sha256": "2fb24e1c0f24b4f151a9b1675438050f5c7e5e7c136d00405b49e94f1deead8a"
     },
     {
       "path": "shiboken6/msvcp140_1.dll",
       "size": 27448,
-      "sha256": "9be10e9f6e97e16a0d8ab85dce76fa27e46ddb3a841eb01f9ad6314c8fe01a01",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/shiboken6/msvcp140_1.dll.gz",
-      "gz_size": 14949,
-      "gz_sha256": "0817d6f72e00d37c923c60ffb5c0b15627d8d9210ecf30061b71b62be04d2b22"
+      "sha256": "9be10e9f6e97e16a0d8ab85dce76fa27e46ddb3a841eb01f9ad6314c8fe01a01"
     },
     {
       "path": "shiboken6/msvcp140_2.dll",
       "size": 271672,
-      "sha256": "29b06a2034f90bc236a05b035852ed7e94adad9b3c049cb7e2a1e3201b541f2e",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/shiboken6/msvcp140_2.dll.gz",
-      "gz_size": 107621,
-      "gz_sha256": "82103342709ac486e8150e84e5001aeb1518fc7c9cbbae94d966a0c79639065f"
+      "sha256": "29b06a2034f90bc236a05b035852ed7e94adad9b3c049cb7e2a1e3201b541f2e"
     },
     {
       "path": "shiboken6/msvcp140_codecvt_ids.dll",
       "size": 23352,
-      "sha256": "45cc272e12a20ad04dab75d68aeb8c8d00d5a0db7200c18ab92453846feee01b",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/shiboken6/msvcp140_codecvt_ids.dll.gz",
-      "gz_size": 13519,
-      "gz_sha256": "19880a9dae4883b83729bab57ff6181050a8ac4f121c96f4704d90cb44724c7c"
+      "sha256": "45cc272e12a20ad04dab75d68aeb8c8d00d5a0db7200c18ab92453846feee01b"
     },
     {
       "path": "shiboken6/Shiboken.pyd",
       "size": 33080,
-      "sha256": "b2b93e18a3f2ffe36dba31a3449de30fe49cd9daafe308eaa84afe75a06c6394",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/shiboken6/Shiboken.pyd.gz",
-      "gz_size": 18142,
-      "gz_sha256": "0543fb773b4edf344ee969794fd585820f63b4a3e7a8ccd625fe901aba9307d4"
+      "sha256": "b2b93e18a3f2ffe36dba31a3449de30fe49cd9daafe308eaa84afe75a06c6394"
     },
     {
       "path": "shiboken6.abi3.dll",
       "size": 401720,
-      "sha256": "64634a0f9591481a8ff4ec218d6fa42c1d9712906a8cf6bdd5a419d42469885b",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/shiboken6.abi3.dll.gz",
-      "gz_size": 194291,
-      "gz_sha256": "3c29452b4321a9bf80486f14fbcb45595292d567f45ae794042752747e7b07fd"
+      "sha256": "64634a0f9591481a8ff4ec218d6fa42c1d9712906a8cf6bdd5a419d42469885b"
     },
     {
       "path": "starsavior/business/profiles/events/attack.json",
@@ -3205,11 +3085,11 @@
     },
     {
       "path": "StarSaviorConsole.exe",
-      "size": 114125824,
-      "sha256": "9978dcd53b66eef8390a3c4eedd07a041d0f836163b9f2145ddc5a8cd82b8a61",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/StarSaviorConsole.exe.gz",
-      "gz_size": 37873282,
-      "gz_sha256": "775ee23a4a83354d900889be98ffdd2fd5adeb7f2f95ed7a83a591eed3049846"
+      "size": 114162176,
+      "sha256": "7b80b84820fe44bfb8379e3d44330425b7571b09dce92a4a5380a5411ec8967f",
+      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.2/StarSaviorConsole.exe.gz",
+      "gz_size": 37883199,
+      "gz_sha256": "43820bfe7ef36c76c08aee57ee746678acc32602dc103bee2e7def9972dec402"
     },
     {
       "path": "tcl/auto.tcl",
@@ -10884,12 +10764,12 @@
     {
       "path": "使用说明.txt",
       "size": 1195,
-      "sha256": "e25e4471af49a4e38a480880412d0740e22c970d4c397b87dce59e7d78e3ae82",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.1/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.txt.gz",
+      "sha256": "782444324d9583c13794331100ee900e02659ffdb73ff54d5a3b505d3fd9cd88",
+      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.2/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.txt.gz",
       "gz_size": 822,
-      "gz_sha256": "fb1a3b7c6db69d96f9a911d62af3ecb0b1caba33fdf889f21fa7fb2d6c572c6b"
+      "gz_sha256": "4b6516fdc0dd37db4159722aaf6e92aced68dc717e3dc3d6938540bf3c91db4e"
     }
   ],
-  "notes": "StarSavior v6.6.1：全设备账号授权、账号登录/续费、购买直充",
-  "signature": "SQky1S2dHlEKQDXliXI0AT+BEz4cUYQ7Y0/3lPPhnnHQwITyXe6brRl22iJN4sOr72MXukmkFuTgcPU7hgoMBw=="
+  "notes": "StarSavior v6.6.2",
+  "signature": "bmML43VMFFnnjlsYsCwKARsQGsnjgSWvuqtwHQNbNuZQKIte0x+28MyrLxWfE7J0U9HI0HLD8JzkRcXf7TruDg=="
 }
