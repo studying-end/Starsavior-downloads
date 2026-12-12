@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "app_version": "6.6.5",
+  "app_version": "6.6.6",
   "min_version": "",
-  "generated_at": "2026-12-12T13:39:06Z",
+  "generated_at": "2026-12-12T15:53:12Z",
   "archive": {
-    "name": "starsavior-app-6.6.5.zip",
-    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.5/starsavior-app-6.6.5.zip",
-    "size": 234765035,
-    "sha256": "fdd464fa97385961a4bcabac105a5a94a511f745a1039f6b30a285f0855e71e9",
-    "fallback_url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/starsavior-app-6.6.5.zip"
+    "name": "starsavior-app-6.6.6.zip",
+    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.6/starsavior-app-6.6.6.zip",
+    "size": 234770887,
+    "sha256": "0838dd81480013b4f97d72bfe4d0e44fef2550136f9540bd26bbf208ffafec29",
+    "fallback_url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/starsavior-app-6.6.6.zip"
   },
   "files_total": 2150,
   "files_changed": 2,
@@ -3085,11 +3085,11 @@
     },
     {
       "path": "StarSaviorConsole.exe",
-      "size": 114358784,
-      "sha256": "247f06ddc452863a546039164ca2cd0e3809049c748e4bb59ffd544c9213aa68",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.5/StarSaviorConsole.exe.gz",
-      "gz_size": 37946827,
-      "gz_sha256": "55967e1501a445df4e03bdb127357d94a6528359e43c5dd9084358ffd22483be"
+      "size": 114370560,
+      "sha256": "3cc67ffcd5494922b16f37bd57698817548762b60c5d0dc389a67068ec5a0b06",
+      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.6/StarSaviorConsole.exe.gz",
+      "gz_size": 37952680,
+      "gz_sha256": "33edc07307c33544040a4b89ec9de20772b65a6f8428ce52037a4616c802b5c5"
     },
     {
       "path": "tcl/auto.tcl",
@@ -10764,12 +10764,12 @@
     {
       "path": "使用说明.txt",
       "size": 1195,
-      "sha256": "c120617f21c11846710b9c2a4487fd28b61d848f2b2c96c086f08e4d62ead986",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.5/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.txt.gz",
-      "gz_size": 822,
-      "gz_sha256": "aba67fa7cf443fcc58027df0e0bc7af001d5233c81c27f72cdac8a10d82deacd"
+      "sha256": "5050f197675392fbb5d69ec0bd966bba8b4dea78705af0f5a8731d2df978d796",
+      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.6/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.txt.gz",
+      "gz_size": 821,
+      "gz_sha256": "b5691e8a354d61fe1b8cdef448b9c2f1a9cdaa68cb746e8349bc8344d14c05de"
     }
   ],
-  "notes": "StarSavior v6.6.5",
-  "signature": "MRB0Mux1dKUlbDQHFXfM7Tar8XE38QPVI9WeGTviLbPaj882m0uoNZNvJ1Cp88IjhOdhwIPi4O5qjOF3pI4XBA=="
+  "notes": "StarSavior v6.6.6",
+  "signature": "jlhkB5V9jrwKmot8iyj2bD6YSahiO2k+03UNgLA0OFNNyAfwB6duzJlXTrHD6kKuxrTjnEPD3ZQQtuhRH7lsAQ=="
 }
