@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "app_version": "6.6.6",
+  "app_version": "6.6.7",
   "min_version": "",
-  "generated_at": "2026-12-12T15:53:12Z",
+  "generated_at": "2026-12-15T17:03:23Z",
   "archive": {
-    "name": "starsavior-app-6.6.6.zip",
-    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.6/starsavior-app-6.6.6.zip",
-    "size": 234770887,
-    "sha256": "0838dd81480013b4f97d72bfe4d0e44fef2550136f9540bd26bbf208ffafec29",
-    "fallback_url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/starsavior-app-6.6.6.zip"
+    "name": "starsavior-app-6.6.7.zip",
+    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.7/starsavior-app-6.6.7.zip",
+    "size": 234841833,
+    "sha256": "6c61bd4b8faa0d1aedfc0cc0f23b5180477c4bf2290a60b6f1af1be3b483e124",
+    "fallback_url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/starsavior-app-6.6.7.zip"
   },
   "files_total": 2150,
   "files_changed": 2,
@@ -3085,11 +3085,11 @@
     },
     {
       "path": "StarSaviorConsole.exe",
-      "size": 114370560,
-      "sha256": "3cc67ffcd5494922b16f37bd57698817548762b60c5d0dc389a67068ec5a0b06",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.6/StarSaviorConsole.exe.gz",
-      "gz_size": 37952680,
-      "gz_sha256": "33edc07307c33544040a4b89ec9de20772b65a6f8428ce52037a4616c802b5c5"
+      "size": 114577408,
+      "sha256": "912c81d0f4983910a85350ff5355d17949aea5cb079552e55fe4d2e800e33dc9",
+      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.7/StarSaviorConsole.exe.gz",
+      "gz_size": 38023625,
+      "gz_sha256": "975e2b58ea138705682cb810c6ff9f205111598f066b5246bc17160e4676e8cd"
     },
     {
       "path": "tcl/auto.tcl",
@@ -10764,12 +10764,12 @@
     {
       "path": "使用说明.txt",
       "size": 1195,
-      "sha256": "5050f197675392fbb5d69ec0bd966bba8b4dea78705af0f5a8731d2df978d796",
-      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.6/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.txt.gz",
-      "gz_size": 821,
-      "gz_sha256": "b5691e8a354d61fe1b8cdef448b9c2f1a9cdaa68cb746e8349bc8344d14c05de"
+      "sha256": "b2bafb4662f4ad2e3c3be665e6061f7c2cb978b94763a14fef82929cc5c3a368",
+      "url": "https://starsavior.oss-cn-guangzhou.aliyuncs.com/app/files/6.6.7/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.txt.gz",
+      "gz_size": 822,
+      "gz_sha256": "03242d7e789b4efb713474e50c685ebe9707517d2c712f9e2ec39313830ddd75"
     }
   ],
-  "notes": "StarSavior v6.6.6",
-  "signature": "jlhkB5V9jrwKmot8iyj2bD6YSahiO2k+03UNgLA0OFNNyAfwB6duzJlXTrHD6kKuxrTjnEPD3ZQQtuhRH7lsAQ=="
+  "notes": "StarSavior v6.6.7｜修复种马、战马、因子配置混排及部分设置保存后丢失，恢复界面缩放和常用入口。新增战马独立的特殊旅程票开局选项。修复日常活动与 RTA 配置保存异常，优化周联赛奖励弹窗确认。",
+  "signature": "5s0n7hGUaPmAJKUT0xhcLJc90QyCTXAeub3eq/EIbZWiy3JMdKVjWN0CZZq07kdHkMEcYaOUc8ryltSNgxm4Aw=="
 }
