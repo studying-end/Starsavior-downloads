@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "channel": "stable",
-  "data_version": "2026.12.22.1",
-  "generated_at": "2026-12-23T11:01:20Z",
-  "min_app": "6.6.10",
+  "data_version": "2026.12.24.1",
+  "generated_at": "2026-12-24T12:03:31Z",
+  "min_app": "6.6.11",
   "archive": {
-    "name": "starsavior-data-2026.12.22.1.zip",
-    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.10/starsavior-data-2026.12.22.1.zip",
-    "size": 9982866,
-    "sha256": "f3840b815bb1dd14a07b1353688abdd9cf6f447d08c2de22a5e6687ce90eb613"
+    "name": "starsavior-data-2026.12.24.1.zip",
+    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.11/starsavior-data-2026.12.24.1.zip",
+    "size": 10633801,
+    "sha256": "d4e2812ac992c806343464038a4430e6782e892c2acfbd1534aca93c068ecd4d"
   },
   "files": [
     {
@@ -932,9 +932,184 @@
       "sha256": "25e2c2042ac7df3457018a64029a0faad51889e9e437318b7d1b62769eb6cf09"
     },
     {
+      "path": "templates/charms/5070001.png",
+      "size": 19549,
+      "sha256": "89f5147f05ca923faa95687526ebeb01fccc8e9ade078250196c3a20ec8c82dd"
+    },
+    {
+      "path": "templates/charms/5070002.png",
+      "size": 21288,
+      "sha256": "d480e2049eb2efd392b3e6219af34f1123fd3f9ef4fb679d8dab9acd598719dd"
+    },
+    {
+      "path": "templates/charms/5070003.png",
+      "size": 19389,
+      "sha256": "fe8ff390ec0cf8d4e30ac16980605074c4851129a69a3a294bb2e2a70625754d"
+    },
+    {
+      "path": "templates/charms/5070004.png",
+      "size": 18182,
+      "sha256": "c29b93db5de173a9888c45e504eb4153ee5467cd6411913b31c64b78732be60e"
+    },
+    {
+      "path": "templates/charms/5070005.png",
+      "size": 18185,
+      "sha256": "861f70d474c85b11b1bd413209069ff9d6a3fa8685c0819e53c2e3f0d1e5d41b"
+    },
+    {
+      "path": "templates/charms/5070006.png",
+      "size": 17461,
+      "sha256": "88fd72b6b168d21deb9c81e75f495850e6d71c3168c7f970ba628ca9023ed9c5"
+    },
+    {
+      "path": "templates/charms/5070007.png",
+      "size": 14458,
+      "sha256": "b9e0a2b63b8b1823f24e7e0d6b29511d8031d93df5d8a28a0b15bffec5ff62c0"
+    },
+    {
+      "path": "templates/charms/5070008.png",
+      "size": 21479,
+      "sha256": "2f48c14602864b8e8ba6a4a2c04916a6f1386c483d9fc64d034d30e5ad63bbca"
+    },
+    {
+      "path": "templates/charms/5071001.png",
+      "size": 16964,
+      "sha256": "b1596e5d70f7b5be20958e2fdc1f6918d59ba8b0d6be27aed02c98bcf40efc43"
+    },
+    {
+      "path": "templates/charms/5071002.png",
+      "size": 22306,
+      "sha256": "00f61ca91b6f73b118f5e21f7066f88cf64c4bdc2ff94939d34746e7fb838fba"
+    },
+    {
+      "path": "templates/charms/5071003.png",
+      "size": 21716,
+      "sha256": "3fc244a8907b356237a07a9d32773714b40c668c42743a5ae6ebabd868b095ff"
+    },
+    {
+      "path": "templates/charms/5071004.png",
+      "size": 18834,
+      "sha256": "f1201df1fdffd8a43bae7136997d92ec5b493cf8a177f00f12770e631cc0b242"
+    },
+    {
+      "path": "templates/charms/5071005.png",
+      "size": 18534,
+      "sha256": "cb1fd83b31a00bfd257dfcb8156a6cacbb51752114aa973c568c48dbab7e2f8f"
+    },
+    {
+      "path": "templates/charms/5071006.png",
+      "size": 17907,
+      "sha256": "612a58898d5aedc433fbfb9c6d2e55cedb2b4c438fbfbbae8054b94b86f93101"
+    },
+    {
+      "path": "templates/charms/5071007.png",
+      "size": 13025,
+      "sha256": "1e53306b3449e829ebf1b6fb1cebcc169ffc8e2cf48659b5e0b32100688ca915"
+    },
+    {
+      "path": "templates/charms/5071008.png",
+      "size": 19325,
+      "sha256": "03daae1bc079c8591a2e8af834fe430be44782ac604063eee33b09708ae3cdfa"
+    },
+    {
+      "path": "templates/charms/5072001.png",
+      "size": 17593,
+      "sha256": "9425fc6792a748817d8ed2a6590fbe8e7a6f4d3b8964fa8c25b10bbf33d70b73"
+    },
+    {
+      "path": "templates/charms/5072002.png",
+      "size": 19530,
+      "sha256": "f47cb51d23802aaaf96e6c9f63a91b0208d72297a1083ac5a8cf8e913b887881"
+    },
+    {
+      "path": "templates/charms/5072003.png",
+      "size": 18746,
+      "sha256": "15b3a8bf4be00d5c2697a545b52d70fbad6d5fd6a73d95ec3ab363c24a5e4f79"
+    },
+    {
+      "path": "templates/charms/5072004.png",
+      "size": 18273,
+      "sha256": "4a324912b64220150ff11e9ca3a7a8e68b1ebef1e01c6af303ef7c3ff694c28d"
+    },
+    {
+      "path": "templates/charms/5072005.png",
+      "size": 18025,
+      "sha256": "36f932fc2850840529aacc13e89e5a4935fc01c1a26910abf383814d1bc7c460"
+    },
+    {
+      "path": "templates/charms/5072006.png",
+      "size": 16361,
+      "sha256": "9bccd48454f2586806808f3b058d73a999937d9e6dab2eed979f283c6bb1560c"
+    },
+    {
+      "path": "templates/charms/5072007.png",
+      "size": 15487,
+      "sha256": "83a0129a0f5fb188536829a9beaaed1aab9cb6bf5cc2655843415406cc7dd38f"
+    },
+    {
+      "path": "templates/charms/5072008.png",
+      "size": 21329,
+      "sha256": "fbed0aa3af3f9ba34bc36714bf294f8ef09ae61c86817c14f7697b042748fb18"
+    },
+    {
+      "path": "templates/charms/5370001.png",
+      "size": 18784,
+      "sha256": "7add15d40a5ebe8feb90fa8ab2669a6d20d64f31fd1abca43d0677485de259a8"
+    },
+    {
+      "path": "templates/charms/5370002.png",
+      "size": 19086,
+      "sha256": "18db458bdfca2fb3e13e0b98ea734cb784c458e277e0b8ffa97513d5ae5d14db"
+    },
+    {
+      "path": "templates/charms/5370003.png",
+      "size": 19593,
+      "sha256": "14be8b10fe8a01ea3b8fbfb4948445b99675a7ba7cd45083516ec6e127245bac"
+    },
+    {
+      "path": "templates/charms/5370004.png",
+      "size": 20101,
+      "sha256": "0026f6c9ae67cf3fc45969235afe33f9bfb94307e82bf877d625d9a0d2e54d3a"
+    },
+    {
+      "path": "templates/charms/5370005.png",
+      "size": 19813,
+      "sha256": "c1d3b965e2855f0962b6fa7702f3fdec65b24c185e0434a69cd2d521ebaa5488"
+    },
+    {
+      "path": "templates/charms/5370006.png",
+      "size": 17944,
+      "sha256": "95ca47f15ed44f9e31863b92afffba252ed693a9250984731ec324a118db823b"
+    },
+    {
+      "path": "templates/charms/5370007.png",
+      "size": 13623,
+      "sha256": "91ea214931ff731fa5e476b7016cd723f03080119fada675d39e4c150a7ed01a"
+    },
+    {
+      "path": "templates/charms/5370008.png",
+      "size": 17322,
+      "sha256": "98b186bffbb72d4b0211ded56cd20d400e8085c3fba48b1105e828117870c98f"
+    },
+    {
+      "path": "templates/charms/5370009.png",
+      "size": 18377,
+      "sha256": "8cd71859f031bcaf43342167a921262224ea5b8fd32a66dcabb2057797969f3b"
+    },
+    {
+      "path": "templates/charms/5370010.png",
+      "size": 17616,
+      "sha256": "da1791985ecb0abaf2846951b46fabe93df9d8f811a1d02d7b572291040c42c9"
+    },
+    {
+      "path": "templates/charms/5370011.png",
+      "size": 19279,
+      "sha256": "f928eb7bd73384b4c5ff2e311d6f6324d497b2b72e9436f1741c21188e3604e3"
+    },
+    {
       "path": "templates/charms/charms.json",
-      "size": 582,
-      "sha256": "43718ec505ef33fccbacdb004e2f798af2b9934acf125ea6744708186853714a"
+      "size": 5861,
+      "sha256": "53c10771f16724547ef1ed03dd520b79add70d7631d52c8e0c7d14fc3a341e51"
     },
     {
       "path": "templates/commission_header.png",
@@ -2168,5 +2343,5 @@
     }
   ],
   "notes": "",
-  "signature": "FlNJ9Mp0+B98dVdJ+x3VvduLACJYX9XZGsE7EBEtw7P6B68VB7c/MB3wwmYpTJBdTTPeqyiPZXnAYFQrLl5xDw=="
+  "signature": "yb1RCihTlzeQcO8DgTlTpkZb+uxRb/rJBm7kusFdUPUA38tx27N2FvAoQJW2MeUG7wa+yE6QqUbuMkl7BemyBw=="
 }
