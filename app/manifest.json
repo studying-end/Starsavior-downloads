@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "app_version": "6.6.10",
+  "app_version": "6.6.11",
   "min_version": "6.0.0",
-  "generated_at": "2026-12-23T11:01:51Z",
+  "generated_at": "2026-12-24T12:05:24Z",
   "archive": {
-    "name": "starsavior-app-6.6.10.zip",
-    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.10/starsavior-app-6.6.10.zip",
-    "size": 234963891,
-    "sha256": "476cfda9aef30fc2d08af40ec61760f75cb843ab67b8a25f96e9ec56250c82b2"
+    "name": "starsavior-app-6.6.11.zip",
+    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.11/starsavior-app-6.6.11.zip",
+    "size": 234941121,
+    "sha256": "4f2e0cf1545eb32a9ae53d1ba40efdbe33dcc5463ac0052dbec9858386f0370d"
   },
-  "files_total": 2156,
-  "files_changed": 8,
+  "files_total": 2150,
+  "files_changed": 2,
   "files": [
     {
       "path": "81d243bd2c585b0f4821__mypyc.pyd",
@@ -3028,54 +3028,6 @@
       "sha256": "827fe7c7404d6ba38cdcc0422153b97424036af473ad51f415a781c13353640d"
     },
     {
-      "path": "starsavior/templates/event_forward_all.png",
-      "size": 39551,
-      "sha256": "a72f62c678eec57a476962e6cc318432592a7fa596a57b169e99221d68e6ad6a",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.10/patch-dd41abb7466f7baf8950800d211d4fe250f01f31d74f14e10b395cdee87ca240.gz",
-      "gz_size": 39560,
-      "gz_sha256": "dd41abb7466f7baf8950800d211d4fe250f01f31d74f14e10b395cdee87ca240"
-    },
-    {
-      "path": "starsavior/templates/event_forward_checked.png",
-      "size": 1258,
-      "sha256": "8b3b36d1c5a5d5f8892261bd9e9027a1da72f42d142a0cf0e6c97086786316bc",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.10/patch-525bd41d9f1e67fdf0d93ff1ad632e5f96ce98da0a34567896851a96b254e768.gz",
-      "gz_size": 1281,
-      "gz_sha256": "525bd41d9f1e67fdf0d93ff1ad632e5f96ce98da0a34567896851a96b254e768"
-    },
-    {
-      "path": "starsavior/templates/event_forward_decide.png",
-      "size": 3401,
-      "sha256": "1212372809671f636c0ee72306313ea91492dbd24268d9147752587924995456",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.10/patch-b1aa209769ab8532d797d6bf9af9438ecee141d6a84983210dfe22fff3e7abb3.gz",
-      "gz_size": 3424,
-      "gz_sha256": "b1aa209769ab8532d797d6bf9af9438ecee141d6a84983210dfe22fff3e7abb3"
-    },
-    {
-      "path": "starsavior/templates/event_forward_title.png",
-      "size": 8710,
-      "sha256": "690896fe02b46fdf416d40d231834b367a9a032a84a327c8169ac6a7c62dd195",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.10/patch-875ba6d37e8f8d73d8f1dacc70e55c6ac94e16c375a941a34ee687fea0d9dbb6.gz",
-      "gz_size": 8703,
-      "gz_sha256": "875ba6d37e8f8d73d8f1dacc70e55c6ac94e16c375a941a34ee687fea0d9dbb6"
-    },
-    {
-      "path": "starsavior/templates/journey_fast_gear.png",
-      "size": 2638,
-      "sha256": "8afc98bfa97099f2aeea676ff4ba78e4f0976ff4be1047dffa8d3690a9d9b3e1",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.10/patch-1e8426fb8dec258504ce67692365927300ad64f43c8e924d37bc269045dc6954.gz",
-      "gz_size": 2661,
-      "gz_sha256": "1e8426fb8dec258504ce67692365927300ad64f43c8e924d37bc269045dc6954"
-    },
-    {
-      "path": "starsavior/templates/journey_fast_off.png",
-      "size": 1716,
-      "sha256": "9891b75d097cf814e78550d760abfbfac82e7f2c4fe400b24bd121fd050e1b96",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.10/patch-d268ff28a75b8f28a2fdce38098d80931acc0650165581c04ae5706667138127.gz",
-      "gz_size": 1739,
-      "gz_sha256": "d268ff28a75b8f28a2fdce38098d80931acc0650165581c04ae5706667138127"
-    },
-    {
       "path": "starsavior/templates/menu_diamond.png",
       "size": 20506,
       "sha256": "aac735ff3b0a3eacad66fd2cf7ced2c125bbf09be8053adffe20358917418b7c"
@@ -3132,11 +3084,11 @@
     },
     {
       "path": "StarSaviorConsole.exe",
-      "size": 114762240,
-      "sha256": "757ec64826052c35e931539513875da1a7e685b67d0944fcefd036c832ff6500",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.10/patch-70ca06b7cecd25a10b0b499617b9719a2ff1fb18693f8268199ac6c4ab670dd5.gz",
-      "gz_size": 38087446,
-      "gz_sha256": "70ca06b7cecd25a10b0b499617b9719a2ff1fb18693f8268199ac6c4ab670dd5"
+      "size": 114864128,
+      "sha256": "c3e117a0c8a1b45f0b881dbae8175d6d701fc238b3cff047e2e14399503fa869",
+      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.11/patch-9762a319155b114afde84c357f6fee0ae5e20ec63770b95117162f35bf7a5aa6.gz",
+      "gz_size": 38122912,
+      "gz_sha256": "9762a319155b114afde84c357f6fee0ae5e20ec63770b95117162f35bf7a5aa6"
     },
     {
       "path": "tcl/auto.tcl",
@@ -10811,12 +10763,12 @@
     {
       "path": "使用说明.txt",
       "size": 1196,
-      "sha256": "17aadbcbcd3c31f0cc5735e36c7c20de73c2824dadcfbe07a6a558e17104247c",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.10/patch-1201d4cad2de52dd0f5bfc4819b883378392f18087261a0e8bfe8f52b88685fe.gz",
+      "sha256": "3b8cbad5a1157e3d790dc95db06067b13475b125359a5dc4e2f1450ba76d8676",
+      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.11/patch-1a4bcb2d374a329b43652a3db747f04e8b91ae9c3528f1e3e0a8af8dfc713f22.gz",
       "gz_size": 823,
-      "gz_sha256": "1201d4cad2de52dd0f5bfc4819b883378392f18087261a0e8bfe8f52b88685fe"
+      "gz_sha256": "1a4bcb2d374a329b43652a3db747f04e8b91ae9c3528f1e3e0a8af8dfc713f22"
     }
   ],
-  "notes": "种马、战马统一选「快转所有事件」并确认，途中检测双箭头快进开关，关闭时自动开启。优化事件推荐窗的位置和收起时机，减少遮挡回合入口。",
-  "signature": "+9RNc9FHu+5zbNoHSf7qvq8sTJhcZX7stamtHIe/YJDcJkRpfD6EEsENESWC7qK1dJVawjovc1FubuLO1Xr7Cg=="
+  "notes": "修复战马选装备前的误点和提前记账，内置 35 张装备及证物图标。种马仅学习技巧、天赋、感知，滚动后重新核对技能。优化两种模式的事件快转确认。开启后台输入时自动检查 Helper，失联即停止任务，避免抢鼠标。程序与数据更新使用 GitHub。",
+  "signature": "fYJk//5UVseXu9u/FIokpNdg5rS1DHnDCJ2QhhXMmGf1nsbJuCEg7wZsAZ6YNxWz3MwDQfEDjKdC8M+wHpxmCQ=="
 }
