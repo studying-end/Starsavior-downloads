@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "stable",
   "data_version": "2026.12.24.1",
-  "generated_at": "2026-12-24T12:03:31Z",
+  "generated_at": "2026-12-24T12:04:54Z",
   "min_app": "6.6.11",
   "archive": {
     "name": "starsavior-data-2026.12.24.1.zip",
@@ -2343,5 +2343,5 @@
     }
   ],
   "notes": "",
-  "signature": "yb1RCihTlzeQcO8DgTlTpkZb+uxRb/rJBm7kusFdUPUA38tx27N2FvAoQJW2MeUG7wa+yE6QqUbuMkl7BemyBw=="
+  "signature": "3NojuZl+8tDtLABp3c4dXtK4aV7/S5Pa+9vCQI6nnxoFuA8n4Ch0AcYQEkNdtoLQkV6VShpzfntebyG1O1LyDg=="
 }
