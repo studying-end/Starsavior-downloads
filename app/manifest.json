@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "app_version": "6.6.11",
+  "app_version": "6.6.12",
   "min_version": "6.0.0",
-  "generated_at": "2026-12-24T12:05:24Z",
+  "generated_at": "2026-12-24T15:09:40Z",
   "archive": {
-    "name": "starsavior-app-6.6.11.zip",
-    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.11/starsavior-app-6.6.11.zip",
-    "size": 234941121,
-    "sha256": "4f2e0cf1545eb32a9ae53d1ba40efdbe33dcc5463ac0052dbec9858386f0370d"
+    "name": "starsavior-app-6.6.12.zip",
+    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.12/starsavior-app-6.6.12.zip",
+    "size": 234947648,
+    "sha256": "f621974a4e03a42a98111644ceb02f959f1ea7ba5ca33bcb2586f61f30422203"
   },
   "files_total": 2150,
   "files_changed": 2,
@@ -3084,11 +3084,11 @@
     },
     {
       "path": "StarSaviorConsole.exe",
-      "size": 114864128,
-      "sha256": "c3e117a0c8a1b45f0b881dbae8175d6d701fc238b3cff047e2e14399503fa869",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.11/patch-9762a319155b114afde84c357f6fee0ae5e20ec63770b95117162f35bf7a5aa6.gz",
-      "gz_size": 38122912,
-      "gz_sha256": "9762a319155b114afde84c357f6fee0ae5e20ec63770b95117162f35bf7a5aa6"
+      "size": 114890752,
+      "sha256": "e730b47c4ead394bc025069f4c29e82036ad506753612b3e2fd35b143d87d88a",
+      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.12/patch-c6ae945498a600e80a2a523ce16d809464681c03fd74a616c41bbaccf36b5f86.gz",
+      "gz_size": 38129439,
+      "gz_sha256": "c6ae945498a600e80a2a523ce16d809464681c03fd74a616c41bbaccf36b5f86"
     },
     {
       "path": "tcl/auto.tcl",
@@ -10763,12 +10763,12 @@
     {
       "path": "使用说明.txt",
       "size": 1196,
-      "sha256": "3b8cbad5a1157e3d790dc95db06067b13475b125359a5dc4e2f1450ba76d8676",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.11/patch-1a4bcb2d374a329b43652a3db747f04e8b91ae9c3528f1e3e0a8af8dfc713f22.gz",
+      "sha256": "2b98f3104985a28404866ae600fc0a787562275ce2ba6ac2ae38832d6cd69e84",
+      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.12/patch-d77c58882cc4828bc259951999899710d9ff661e03749322437cb5e53a536338.gz",
       "gz_size": 823,
-      "gz_sha256": "1a4bcb2d374a329b43652a3db747f04e8b91ae9c3528f1e3e0a8af8dfc713f22"
+      "gz_sha256": "d77c58882cc4828bc259951999899710d9ff661e03749322437cb5e53a536338"
     }
   ],
-  "notes": "修复战马选装备前的误点和提前记账，内置 35 张装备及证物图标。种马仅学习技巧、天赋、感知，滚动后重新核对技能。优化两种模式的事件快转确认。开启后台输入时自动检查 Helper，失联即停止任务，避免抢鼠标。程序与数据更新使用 GitHub。",
-  "signature": "fYJk//5UVseXu9u/FIokpNdg5rS1DHnDCJ2QhhXMmGf1nsbJuCEg7wZsAZ6YNxWz3MwDQfEDjKdC8M+wHpxmCQ=="
+  "notes": "修复战马过场误点休息、委托的问题。进入大厅立即停止连续点击，未经主动选择的休息和委托会返回大厅。商店扫描和购买前重新核对界面，避免把训练、休息和委托当作商品。",
+  "signature": "PUHAdVww/Cqe8yy+t/s/s8S/cWEPoSlDgM+303QazdPcabSm2zSe+fW61fUJc/j7wV5xl8la7caY7ynM/Wp8Bw=="
 }
