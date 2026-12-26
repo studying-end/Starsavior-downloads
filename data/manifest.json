@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "data_version": "2026.12.24.1",
-  "generated_at": "2026-12-24T12:04:54Z",
-  "min_app": "6.6.11",
+  "data_version": "2026.12.26.1",
+  "generated_at": "2026-12-26T07:58:39Z",
+  "min_app": "6.6.13",
   "archive": {
-    "name": "starsavior-data-2026.12.24.1.zip",
-    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.11/starsavior-data-2026.12.24.1.zip",
-    "size": 10633801,
-    "sha256": "d4e2812ac992c806343464038a4430e6782e892c2acfbd1534aca93c068ecd4d"
+    "name": "starsavior-data-2026.12.26.1.zip",
+    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.13/starsavior-data-2026.12.26.1.zip",
+    "size": 11082367,
+    "sha256": "7c7b60022de0d82e1893402d520cd3b34bd1f57a8e35cebf15a3f6bd1bca1a05"
   },
   "files": [
     {
       "path": "config.defaults.yaml",
-      "size": 13742,
-      "sha256": "c49e44de0fdfcf402bd7e7ff3584c7bcaefccbbe26019c6aa760000c160af2f3"
+      "size": 13768,
+      "sha256": "7a773e960e6b46bee49e85a843948959c60710f330f506bbbfead11f1c4b3cdd"
     },
     {
       "path": "profiles/events/attack.json",
@@ -1312,6 +1312,46 @@
       "sha256": "6171d8871ea36f0d626855a4e396ea62dda4f5bd4546dc2a36c1ce0e08b10c3a"
     },
     {
+      "path": "templates/daily/activities/orbital_search_3/entry_assault.png",
+      "size": 6703,
+      "sha256": "41437ccf1a8dcb0dc35e8390c62e8739a938bb8771bed5c1c80d984874474ae4"
+    },
+    {
+      "path": "templates/daily/activities/orbital_search_3/entry_challenge.png",
+      "size": 6299,
+      "sha256": "e2d10b496d23f281ca7f8cafb019579af7a468a9ea31267b3b39021404492b41"
+    },
+    {
+      "path": "templates/daily/activities/orbital_search_3/entry_search.png",
+      "size": 3433,
+      "sha256": "c5802b45156a44b93308001f25e51d384f880cbac324f9cae911e484f16cfec7"
+    },
+    {
+      "path": "templates/daily/activities/orbital_search_3/entry_shop.png",
+      "size": 6111,
+      "sha256": "4378e562e5f5848584c78c56a38b726501e7e5e03651f1f48878bff79af3a48b"
+    },
+    {
+      "path": "templates/daily/activities/orbital_search_3/entry_story.png",
+      "size": 6387,
+      "sha256": "644b4cf39f3d7f45c5d45af7d71b86a63521ae644f90a145fa9d48ecde166315"
+    },
+    {
+      "path": "templates/daily/activities/orbital_search_3/entry_tasks.png",
+      "size": 5604,
+      "sha256": "9ed9347dd2e0dab30a167fc7838976caffc737b227e6f600c338c1c66b6a64f4"
+    },
+    {
+      "path": "templates/daily/activities/orbital_search_3.png",
+      "size": 246298,
+      "sha256": "69e760aec118108019208f318fcb44437394c25fba470e0d57b8dfd90085091e"
+    },
+    {
+      "path": "templates/daily/activities/orbital_search_3_hub.png",
+      "size": 157628,
+      "sha256": "efee7131821f5de8115c4e2f11250dae7556f2730790e6e7541e36c629b1e06f"
+    },
+    {
       "path": "templates/daily/activities/overload_cube.png",
       "size": 22798,
       "sha256": "6d27fdd399a46c30b0934c143c7193ce5e7902bb3a03a7c28f96d922c010b18f"
@@ -1772,6 +1812,11 @@
       "sha256": "d9b4cec4a08cd29e5ff2a80733e78f745293c8e7e3520a1bcc237a9430dd425e"
     },
     {
+      "path": "templates/daily/router/event_assault_team3.png",
+      "size": 7072,
+      "sha256": "818e1588759c5c0bee840c3e97655b2f1a7b84e1eab7f7e50c316304ac176b58"
+    },
+    {
       "path": "templates/daily/router/event_challenge.png",
       "size": 114915,
       "sha256": "86d9fc999e4e4e6c9a5b183233d6007a6ea53286f46825cdf7db100cbb8f645e"
@@ -1835,6 +1880,11 @@
       "path": "templates/daily/router/event_story_memoirs.png",
       "size": 4150,
       "sha256": "f56ff6442688ea7ddc42d14b5d3a6073e8531edb71afa77a849fc9173d8c8067"
+    },
+    {
+      "path": "templates/daily/router/event_story_team3.png",
+      "size": 3971,
+      "sha256": "ec087595e01ba773d6343b95f12038436fba50beff77818d180872d070b0252c"
     },
     {
       "path": "templates/daily/router/event_tasks.png",
@@ -2343,5 +2393,5 @@
     }
   ],
   "notes": "",
-  "signature": "3NojuZl+8tDtLABp3c4dXtK4aV7/S5Pa+9vCQI6nnxoFuA8n4Ch0AcYQEkNdtoLQkV6VShpzfntebyG1O1LyDg=="
+  "signature": "1eKXa7ZiMosDBXmc3EV7/tyeJDszbQ/n7Op8IZ22ZeoWOZRKKUfCDq3w87IaPcMxeL2pDFZcpmA4oGzw2kfwCg=="
 }
