@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "app_version": "6.6.12",
+  "app_version": "6.6.13",
   "min_version": "6.0.0",
-  "generated_at": "2026-12-24T15:09:40Z",
+  "generated_at": "2026-12-26T07:59:29Z",
   "archive": {
-    "name": "starsavior-app-6.6.12.zip",
-    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.12/starsavior-app-6.6.12.zip",
-    "size": 234947648,
-    "sha256": "f621974a4e03a42a98111644ceb02f959f1ea7ba5ca33bcb2586f61f30422203"
+    "name": "starsavior-app-6.6.13.zip",
+    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.13/starsavior-app-6.6.13.zip",
+    "size": 234962423,
+    "sha256": "21498e7bd7408ffb4da3d79d1a1d12cc5d539e2521f6590db53b06123850cfec"
   },
   "files_total": 2150,
   "files_changed": 2,
@@ -3084,11 +3084,11 @@
     },
     {
       "path": "StarSaviorConsole.exe",
-      "size": 114890752,
-      "sha256": "e730b47c4ead394bc025069f4c29e82036ad506753612b3e2fd35b143d87d88a",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.12/patch-c6ae945498a600e80a2a523ce16d809464681c03fd74a616c41bbaccf36b5f86.gz",
-      "gz_size": 38129439,
-      "gz_sha256": "c6ae945498a600e80a2a523ce16d809464681c03fd74a616c41bbaccf36b5f86"
+      "size": 114921472,
+      "sha256": "03f2581fe479b35af9e856f3a302378d74ce8a07f175abeaff14a82f396d5c3e",
+      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.13/patch-c0ca20747a229e03023562567928f8160554ef24dd1514296ee39217101afcc3.gz",
+      "gz_size": 38144214,
+      "gz_sha256": "c0ca20747a229e03023562567928f8160554ef24dd1514296ee39217101afcc3"
     },
     {
       "path": "tcl/auto.tcl",
@@ -10763,12 +10763,12 @@
     {
       "path": "使用说明.txt",
       "size": 1196,
-      "sha256": "2b98f3104985a28404866ae600fc0a787562275ce2ba6ac2ae38832d6cd69e84",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.12/patch-d77c58882cc4828bc259951999899710d9ff661e03749322437cb5e53a536338.gz",
+      "sha256": "12168cad4d310797773e5445662aee49a9de01974ccf283cab73ca552928f0d5",
+      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.13/patch-15e8ddc4f32545fc236321bf2e26de1b6ce6da4220920ff6c85fe755b37298f2.gz",
       "gz_size": 823,
-      "gz_sha256": "d77c58882cc4828bc259951999899710d9ff661e03749322437cb5e53a536338"
+      "gz_sha256": "15e8ddc4f32545fc236321bf2e26de1b6ce6da4220920ff6c85fe755b37298f2"
     }
   ],
-  "notes": "修复战马过场误点休息、委托的问题。进入大厅立即停止连续点击，未经主动选择的休息和委托会返回大厅。商店扫描和购买前重新核对界面，避免把训练、休息和委托当作商品。",
-  "signature": "PUHAdVww/Cqe8yy+t/s/s8S/cWEPoSlDgM+303QazdPcabSm2zSe+fW61fUJc/j7wV5xl8la7caY7ynM/Wp8Bw=="
+  "notes": "修复帕莱斯立方在页面淡入时被误跳过的问题，新增「轨道搜索队第3小队现场报告」活动识别。后台输入升级至 helper v1.3.2，增加 GitHub 备用下载入口，修复同版本文件占用导致的下载失败。使用后台输入的用户请退出脚本和游戏后再更新。",
+  "signature": "+9z6ANbTY9SJbFmUXHjhnAbT8yKx0sSflgXN1XytlwZqbapIEt38JBdZaJtl3TQ1fn0W1VPVly0LCOFGEp4mCw=="
 }
