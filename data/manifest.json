@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "data_version": "2026.12.26.1",
-  "generated_at": "2026-12-26T07:58:39Z",
-  "min_app": "6.6.13",
+  "data_version": "2027.01.01.1",
+  "generated_at": "2027-01-01T11:30:52Z",
+  "min_app": "6.6.15",
   "archive": {
-    "name": "starsavior-data-2026.12.26.1.zip",
-    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.13/starsavior-data-2026.12.26.1.zip",
-    "size": 11082367,
-    "sha256": "7c7b60022de0d82e1893402d520cd3b34bd1f57a8e35cebf15a3f6bd1bca1a05"
+    "name": "starsavior-data-2027.01.01.1.zip",
+    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.15/starsavior-data-2027.01.01.1.zip",
+    "size": 11318758,
+    "sha256": "f7d0cc6ff699affb7e4fe7ff9aefdeccb05d48133136aedfea1978787515c156"
   },
   "files": [
     {
       "path": "config.defaults.yaml",
-      "size": 13768,
-      "sha256": "7a773e960e6b46bee49e85a843948959c60710f330f506bbbfead11f1c4b3cdd"
+      "size": 13780,
+      "sha256": "69194ad5e7a7bb7df30c9681afc148cf3b21cf3dac6e53f2a8fbe5fa0d29b46d"
     },
     {
       "path": "profiles/events/attack.json",
@@ -1362,6 +1362,66 @@
       "sha256": "c7e2528668993978ea91c5e1ee94a96251cfb0b2cb98dc2bba223257e0bb729c"
     },
     {
+      "path": "templates/daily/activities/strega/entry_assault.png",
+      "size": 6094,
+      "sha256": "9f6f9a6e354210bb3611a373994021433df8e40fef55d17187c633827cd2e8aa"
+    },
+    {
+      "path": "templates/daily/activities/strega/entry_orbital.png",
+      "size": 6792,
+      "sha256": "6e48da21786f5899180dbab9de02a643d97257c06a197d6e0a45e14f89799e4e"
+    },
+    {
+      "path": "templates/daily/activities/strega/entry_search.png",
+      "size": 1184,
+      "sha256": "1af9cedeac0e0a6eaa735974652ba59fd40d36237c10020ffd9aa09843701494"
+    },
+    {
+      "path": "templates/daily/activities/strega/entry_shop.png",
+      "size": 7146,
+      "sha256": "6b37e1456ce02a76ecf1e53d900dcf443f8b48f87d2285df01f4952d3b524e1e"
+    },
+    {
+      "path": "templates/daily/activities/strega/entry_story.png",
+      "size": 16958,
+      "sha256": "ce7e317102615eedbc144446277af1a7f9b324f010018dd73b4fd9d87a0c6b32"
+    },
+    {
+      "path": "templates/daily/activities/strega/entry_tasks.png",
+      "size": 4735,
+      "sha256": "5a57a1392ebdf05044427bb9132b442146db407956d66de688e3acb9f989db65"
+    },
+    {
+      "path": "templates/daily/activities/strega/story_claimed.png",
+      "size": 1849,
+      "sha256": "63f8710f5cb6dfd06eb14288b743714bfddb4008ed32f5cc4cbd15b78a18d969"
+    },
+    {
+      "path": "templates/daily/activities/strega/story_edge.png",
+      "size": 2332,
+      "sha256": "7562f3573b82cd9403ccdaf5bf5aaf285fe3eb0d2c019c91ae02bdfbf7b14d82"
+    },
+    {
+      "path": "templates/daily/activities/strega/story_first.png",
+      "size": 11356,
+      "sha256": "7211ae5c85071e26096e7fc931612ee869275ab598600aa8706d3992a2f3a443"
+    },
+    {
+      "path": "templates/daily/activities/strega/story_play.png",
+      "size": 4503,
+      "sha256": "b881d7ce0a2c7d8c43714db059144a53e06c45d2038886639953575e4c36daf4"
+    },
+    {
+      "path": "templates/daily/activities/strega.png",
+      "size": 83311,
+      "sha256": "617b39d96017329800f8f7ab1755fb8f80ad5a3f43392668b1e6d1751abd3c0a"
+    },
+    {
+      "path": "templates/daily/activities/strega_hub.png",
+      "size": 31056,
+      "sha256": "660694519ced97806b8c50d211edf5f4a536325028642e78de69beedf33461bf"
+    },
+    {
       "path": "templates/daily/activities/warrior_heart.png",
       "size": 266450,
       "sha256": "0772b3aece01478a55076a21adc9f385b0fc88ac3c2a78739a68959528541065"
@@ -1812,6 +1872,11 @@
       "sha256": "d9b4cec4a08cd29e5ff2a80733e78f745293c8e7e3520a1bcc237a9430dd425e"
     },
     {
+      "path": "templates/daily/router/event_assault_strega.png",
+      "size": 12972,
+      "sha256": "8b62a732ce06bac6581a959832f3deb37a718c169317397550a8c369cc8570a2"
+    },
+    {
       "path": "templates/daily/router/event_assault_team3.png",
       "size": 7072,
       "sha256": "818e1588759c5c0bee840c3e97655b2f1a7b84e1eab7f7e50c316304ac176b58"
@@ -1820,6 +1885,11 @@
       "path": "templates/daily/router/event_challenge.png",
       "size": 114915,
       "sha256": "86d9fc999e4e4e6c9a5b183233d6007a6ea53286f46825cdf7db100cbb8f645e"
+    },
+    {
+      "path": "templates/daily/router/event_formation.png",
+      "size": 3456,
+      "sha256": "a962349e620ea071687bcc3cf5a47e1239ca22b61214c8e6c672b06584b1a279"
     },
     {
       "path": "templates/daily/router/event_hub.png",
@@ -1852,6 +1922,11 @@
       "sha256": "06092e79b2cdb35e7e41afaa882a4482f458561cd49207d53c47df057b44ec9b"
     },
     {
+      "path": "templates/daily/router/event_orbital_strega.png",
+      "size": 9909,
+      "sha256": "1cbe7cf19a49c0f8b3483ca76f26105e6024dc4e36c3826173ad9d812a245cfa"
+    },
+    {
       "path": "templates/daily/router/event_progress.png",
       "size": 13419,
       "sha256": "5651799b8f42098ddd03cef334a109e8148803f0778699702844676f2792de83"
@@ -1860,6 +1935,11 @@
       "path": "templates/daily/router/event_shop.png",
       "size": 3775,
       "sha256": "6912df490c1724628c9a854eecfb7cf8e5814658b234e2341d3d4e62143ff972"
+    },
+    {
+      "path": "templates/daily/router/event_shop_strega.png",
+      "size": 2158,
+      "sha256": "1a74cd59f0c713db0a56c123bd05b5a69900bee122fc80ea301fa694298b083e"
     },
     {
       "path": "templates/daily/router/event_story.png",
@@ -1882,6 +1962,11 @@
       "sha256": "f56ff6442688ea7ddc42d14b5d3a6073e8531edb71afa77a849fc9173d8c8067"
     },
     {
+      "path": "templates/daily/router/event_story_strega.png",
+      "size": 22566,
+      "sha256": "5efe02848f47783314d1ebda065bc80c5dc8e0e0d5a5f84ebf56b1c99b9d9760"
+    },
+    {
       "path": "templates/daily/router/event_story_team3.png",
       "size": 3971,
       "sha256": "ec087595e01ba773d6343b95f12038436fba50beff77818d180872d070b0252c"
@@ -1895,6 +1980,11 @@
       "path": "templates/daily/router/event_tasks_memoirs.png",
       "size": 4270,
       "sha256": "db6876df2f983e6752c5ac2c0dfd26ac37298a23e7c2d2ac46a1edaa5684b729"
+    },
+    {
+      "path": "templates/daily/router/event_tasks_strega.png",
+      "size": 4828,
+      "sha256": "9ab2761542b7bc14c8ac9cd0ad783f4723123d46d50259a0bce154e4b5218c12"
     },
     {
       "path": "templates/daily/router/flashpoint.png",
@@ -2393,5 +2483,5 @@
     }
   ],
   "notes": "",
-  "signature": "1eKXa7ZiMosDBXmc3EV7/tyeJDszbQ/n7Op8IZ22ZeoWOZRKKUfCDq3w87IaPcMxeL2pDFZcpmA4oGzw2kfwCg=="
+  "signature": "JtgCo5yDjK1phpg9h5Daa3shUJO0fgCe/HEhLZTS3boSQssk70ijmMbfq8EhcE4Akv28KR7tEu7hrOhPGigiBA=="
 }
