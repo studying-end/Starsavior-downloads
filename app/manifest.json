@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "app_version": "6.6.14",
+  "app_version": "6.6.15",
   "min_version": "6.0.0",
-  "generated_at": "2026-12-29T12:35:50Z",
+  "generated_at": "2027-01-01T11:31:22Z",
   "archive": {
-    "name": "starsavior-app-6.6.14.zip",
-    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.14/starsavior-app-6.6.14.zip",
-    "size": 234971264,
-    "sha256": "e0b866ffbaf9b7335d04a8f37f02757e9048b1d24cab16aee46a9cd1cc456f30"
+    "name": "starsavior-app-6.6.15.zip",
+    "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.15/starsavior-app-6.6.15.zip",
+    "size": 234996553,
+    "sha256": "131852fec24e3c8b8d71ab21d93e70e60d46b79ce4e1f49315f1f6cece0fd4c4"
   },
   "files_total": 2150,
   "files_changed": 2,
@@ -3084,11 +3084,11 @@
     },
     {
       "path": "StarSaviorConsole.exe",
-      "size": 114939904,
-      "sha256": "92bc17acc9eeb47573da0423827e65ce011022db475781d26eac0c0a6e527935",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.14/patch-02b4f8b015b5f377f88a7d2779af49c541879870e7b2040dffbe6aa50a970301.gz",
-      "gz_size": 38153055,
-      "gz_sha256": "02b4f8b015b5f377f88a7d2779af49c541879870e7b2040dffbe6aa50a970301"
+      "size": 115017216,
+      "sha256": "28f1eda843bb17772d5f0aa87c362e80cf17820202d2787e50443c8733e4661e",
+      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.15/patch-af7b741f62ce7dc719b1147c0d9f4cf22e9bd87c8bb2cd39a3f9afc42589fbe3.gz",
+      "gz_size": 38178344,
+      "gz_sha256": "af7b741f62ce7dc719b1147c0d9f4cf22e9bd87c8bb2cd39a3f9afc42589fbe3"
     },
     {
       "path": "tcl/auto.tcl",
@@ -10763,12 +10763,12 @@
     {
       "path": "使用说明.txt",
       "size": 1196,
-      "sha256": "f7edd6406aeee13a04ec717b8d11de8ec89d2dd3dab434ae905fbd751798eb02",
-      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.14/patch-0ab76d2c36461adff995e8fb44deba01d44288e7dfb8724eecbd9fbe093a5f52.gz",
+      "sha256": "c4b74ca920fd25dff8f508fb68d6e59ee635caab6426533bfcce3f1640c5cd39",
+      "url": "https://github.com/studying-end/Starsavior-downloads/releases/download/v6.6.15/patch-a1460801b7d242b7a3d160dd78536f2e48456486eded5aa35dd68db2cfc614a2.gz",
       "gz_size": 823,
-      "gz_sha256": "0ab76d2c36461adff995e8fb44deba01d44288e7dfb8724eecbd9fbe093a5f52"
+      "gz_sha256": "a1460801b7d242b7a3d160dd78536f2e48456486eded5aa35dd68db2cfc614a2"
     }
   ],
-  "notes": "修复跑马评鉴战准备页在委托和交易之间反复切换的问题。\n修复单列活动袭击第 IV 关被误判为锁定或第 V 关的问题。",
-  "signature": "8H3iU06hCo5nCWrvQlAvndz6h2JHrXasHEW+YjyOjlluQzFtDGDwaTsh0LuUopHnuzjg636JKYxmZH+sZ/CgBA=="
+  "notes": "新增「斯特雷加：拉·维斯塔·奥库尔塔」，支持袭击推关与扫荡、剧情连播、环形链路，以及活动任务和袭击进度领奖。\n\n修复袭击票数与代币连读导致推关提前结束、剧情战结束后仍等待结算的问题。新活动余票为零或无法确认时停止推关与扫荡。剧情首通奖励已领取时会取消重播。若中断后第 7、8 话在屏幕外，请手动续播。\n\n已有日程会保留。更新后在「日常总览 → 配置 → 活动日程」勾选「斯特雷加」，再开启需要的任务总开关和对应活动项。首次安装请下载 StarSavior_v6.6.15_cloud_20270101.zip 并完整解压。",
+  "signature": "PnteG4lj+EeDlr2wbIMooNG8FwrbXdwyyQMS4FJm4SdmQDQIbQpws919MRarMWmr2NmU6EHbAw60xFcUHFS+Ag=="
 }
